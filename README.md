@@ -317,3 +317,124 @@ Developed as a Python and MySQL learning project.
 ---
 
 **Thank you for visiting my project!**
+# 🏫 School Management System
+
+**Created by Raj Sharma**
+
+A Python-based School Management System integrated with MySQL database. This project manages teachers, students, student profiles, examination marks, and exports records into Excel and CSV files.
+
+## 🚀 Features
+
+### 👨‍🏫 Teacher Management
+- Teacher registration
+- Teacher profile login
+- Update teacher details
+- Delete teacher records
+- Search teacher records
+
+### 👨‍🎓 Student Management
+- Student registration
+- Student profile login
+- Update student information
+- Delete student records
+- Search student information
+
+### 📚 Student Marks Management
+- Enter student examination marks
+- Manage six subjects:
+  - Mathematics
+  - Science
+  - Hindi
+  - History
+  - Auto Motive
+  - English
+- Calculate total marks
+- Calculate percentage
+- Remove the lowest subject mark during calculation
+
+### 📊 Excel & CSV Integration
+- Export teacher records to Excel and CSV
+- Export student records to Excel and CSV
+- Export student marks to Excel and CSV
+- Uses Pandas for data management
+
+### 🗄️ Database Management
+- MySQL database integration
+- Automatic database creation
+- Automatic table creation
+- SQL CRUD operations
+
+## 🛠️ Technologies Used
+
+- Python
+- MySQL
+- Pandas
+- MySQL Connector
+- Colorama
+- Webbrowser
+- CSV
+- Excel
+
+## ⚙️ Installation
+
+**1. Clone the repository**
+
+```bash
+git clone https://github.com/rajsharma31102008-arch/PYTHON-PROJECTS.git
+```
+
+**2. Install required libraries**
+
+```bash
+pip install pandas mysql-connector-python colorama openpyxl
+```
+
+**3. Configure MySQL**
+
+Update your MySQL connection details in the Python file:
+
+```python
+dpp = mysql.connector.connect(
+    host="localhost",
+    user="root",
+    password="YOUR_PASSWORD"
+)
+```
+
+**4. Run the project**
+
+```bash
+python school_management.py
+```
+
+## 📁 Project Structure
+
+```text
+School-Management-System/
+│
+├── school_management.py
+├── teacher.csv
+├── teacher.xlsx
+├── students.csv
+├── students.xlsx
+├── student_mark.csv
+└── student_mark.xlsx
+```
+
+## 🎯 Project Objective
+
+The main objective of this project is to simplify school record management using Python and MySQL.
+
+It provides a console-based system for managing teachers, students, and examination records while supporting Excel and CSV exports.
+
+## 👨‍💻 Developer
+
+**Raj Sharma**
+
+GitHub: [@rajsharma31102008-arch](https://github.com/rajsharma31102008-arch)
+
+---
+
+⭐ If you find this project interesting, feel free to explore the repository!
+
+**Status:** Educational Project | Python + MySQL
