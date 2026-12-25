@@ -432,6 +432,108 @@ It provides a console-based system for managing teachers, students, and examinat
 **Raj Sharma**
 
 GitHub: [@rajsharma31102008-arch](https://github.com/rajsharma31102008-arch)
+# 📊 Sales Data Analysis Dashboard
+
+A Python-based Sales Data Analysis Dashboard developed using
+Pandas, Streamlit, Matplotlib, and Object-Oriented Programming (OOP).
+
+This project allows users to enter monthly sales data, store it
+in CSV and Excel files, and visualize sales performance through
+an interactive dashboard.
+
+## 🚀 Features
+
+- User and Manager Login System
+- Monthly Sales Data Entry (January to December)
+- CSV and Excel File Generation
+- Sales Data Analysis using Pandas
+- Interactive Dashboard using Streamlit
+- Monthly Sales Visualization using Matplotlib
+- Total Sales Calculation
+- Average Sales Calculation
+- Highest and Lowest Sales Analysis
+- Overall Sales Trend Analysis
+- Exception Handling
+- Object-Oriented Programming
+
+## 🛠️ Technologies Used
+
+- Python
+- Pandas
+- Streamlit
+- Matplotlib
+- Colorama
+- OpenPyXL
+- CSV and Excel
+
+## 📂 Project Structure
+
+Sales-Data-Analysis-Dashboard/
+│
+├── main.py
+├── requirements.txt
+├── README.md
+├── texst.csv
+└── texst.xlsx
+
+## ⚙️ Installation
+
+### 1. Clone the Repository
+
+git clone https://github.com/YOUR_USERNAME/Sales-Data-Analysis-Dashboard.git
+
+### 2. Install Dependencies
+
+pip install -r requirements.txt
+
+### 3. Run the Python Application
+
+python main.py
+
+### 4. Run the Streamlit Dashboard
+
+streamlit run main.py
+
+Note: Enter monthly sales data through the Python application
+before opening the dashboard.
+
+## 📈 Sales Analysis
+
+The dashboard provides:
+
+1. Total Annual Sales
+2. Average Monthly Sales
+3. Highest Monthly Sales
+4. Lowest Monthly Sales
+5. Monthly Sales Line Graph
+6. Overall Sales Trend
+
+## 🎯 Project Objective
+
+The objective of this project is to apply Python programming,
+data analysis, file handling, data visualization, and OOP
+concepts to a practical sales analysis application.
+
+## 👨‍💻 Developer
+
+**Raj Sharma**
+
+B.Sc. Data Science Student
+
+Skills:
+- Python Programming
+- MySQL
+- Pandas
+- NumPy
+- Data Analysis
+- Data Visualization
+- Streamlit
+
+## ⭐ Support
+
+If you find this project useful, consider giving the
+repository a star!
+
 
 ---
 
